@@ -25,21 +25,23 @@ declare module '@apiverve/sunrisesunset' {
 
 
   interface SunriseSunsetData {
-      solarNoon:     Date | null;
-      sunrise:       Date | null;
-      sunset:        Date | null;
-      sunriseEnd:    Date | null;
-      sunsetStart:   Date | null;
-      dawn:          Date | null;
-      dusk:          Date | null;
-      nauticalDawn:  Date | null;
-      nauticalDusk:  Date | null;
-      nightEnd:      Date | null;
-      night:         Date | null;
-      goldenHourEnd: Date | null;
-      goldenHour:    Date | null;
-      timezone?:     null | string;
-      localTimes?:   SunriseSunsetData;
+      solarNoon:      Date | null;
+      sunrise:        Date | null;
+      sunset:         Date | null;
+      sunriseEnd:     Date | null;
+      sunsetStart:    Date | null;
+      dawn:           Date | null;
+      dusk:           Date | null;
+      nauticalDawn:   Date | null;
+      nauticalDusk:   Date | null;
+      nightEnd:       Date | null;
+      night:          Date | null;
+      goldenHourEnd:  Date | null;
+      goldenHour:     Date | null;
+      timezone?:      null | string;
+      localTimes?:    SunriseSunsetData;
+      sunAlwaysUp?:   boolean | null;
+      sunAlwaysDown?: boolean | null;
   }
 
   export default class sunrisesunsetWrapper {
