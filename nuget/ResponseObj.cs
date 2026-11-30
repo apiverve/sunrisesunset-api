@@ -76,6 +76,12 @@ namespace APIVerve.API.SunriseSunset
 
         [JsonProperty("localTimes", NullValueHandling = NullValueHandling.Ignore)]
         public Data LocalTimes { get; set; }
+
+        [JsonProperty("sunAlwaysUp")]
+        public bool? SunAlwaysUp { get; set; }
+
+        [JsonProperty("sunAlwaysDown")]
+        public bool? SunAlwaysDown { get; set; }
     }
 
     public partial class Premium
